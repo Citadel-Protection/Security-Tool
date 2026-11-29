@@ -1,0 +1,324 @@
+===== waterfall  t=1.2s =====
+  `  ,o   ;'h, j  w5H d ~    7G5::_   .    I 5  D     . H`l-' bI `   q    0 G   
+  '; _oY  _ k' 3  IN :3-    .QUg~:.   a;   5 p4      ~' K  ~  iS '   a`   Y &   
+  ,---4P  -'e9 6_,S  '6 `   :S m.-,   3  _ 1 rI      ', B e;  m  - , 8,   R     
+  8,`o1   t Zj h':A  ti ~~: _ `d_ ;   o_ ; G DT ,    `.    ~  m' 9;. 6~  ~8 `   
+ ,8`~qQ   p'Fq K,   :1t t ` , ~7:,';   ' :-A 6  :    qt ; C:_ v__2:. k'  -3 _:  
+  1,;x  , d.50 1 j7 _86   _ ~ .km,~,  tc`;;  SM ,_   68 - Yd~    j`;~ w  :  ,`  
+  j `q_-, z- r Lj95 ; Y   ; e ~vq88:   0.~'  U5`..   oz    1::9; 6 _;K9~ .  :- .
+  I5. '-~ j;7c 7gh: _8  c `~9~ bn q_ `Pm; ;  6_~6,  '      ;u  ' 4d, 67; f  ~_ ~
+ -4v_r;~: h8`k CR ' - 1 c;  8_8Q jc  `#8'~,.  -  ; '~     _;b Jh T i,1r  h _,~  
+: 6 `6_-' q  & K2 , ,DR.q a~ , P   _ 'V6 x:_  :` _.', :,~ ..9 Dl  `a'Wa`    n. :
+~ P v#~ ~ 1 `B 7Z&p,wQ 'h`0:s. N  `' .XU~as   z'  ;_; ,``,,.n Sv  ~ .Ngp; .'cj__
+,   80;`2.  _Y  _Q5'r4'' :9'H6 Y,  `:  7;nhi_ b, q-_e ';.;-~9 I ; - .H84: ;_ p~:
+'   1#b` -Q '@  ~   o ~b2-E~Qc-A,  k: n2b 4 ;  e m.2- ~.,' eO-8 . ~ '@Yr' :   :-
+;;    9_ ;  dP  ,  .  a7E  ~4  V`  8.rd6m g _  i  `g  :.x,-5&`S -`, so4K; ,   `.
+0-   U m ,J rC  s  .  e;Z,Ja&   `  u b5   f ;     f ` '` 'awB;T ~`3 q %Xo  s   .
+2;   n       l  q  f  p_Zn84M     :up7 0  c,.     n ` nc bct w. `,a 6  @l 0l  3f
+-,     9 s    - 8  c   ~A8m 0  -m _f z 2.-1 y     ; ' 54 9 0 h. n8g s AK  76  yw
+-'         ;           _ j j    h :p Z  , J     , ' m 0    % 1    l          ;x 
+,.     .   _           ;   S    x'`A #  ' P 0     ~ 3 c  6 & ua   8 N   ,~ H ~ '
+_f         '  6        i _ Q    i_,5 7    & 0  .    p d  &:2 0    % M   ~' X ;c 
+v          -     .     3 ' P    #;-F U  , 6 d` ~  -   y  # 3 4    % 1   .~   r ~
+zr      '  `  ,        s~, 6    I;aT    5 V 8  '~ 6~v    B G 0    G:K   n:   w i
+n7      .  ,  `:_        i    , H'      d'8 8  ` ,8-# X    & S     _     ,   ece
+p2      -  2  '          5      1p      m'  R  m :9 K C'          6:  ~ 91   ZH 
+~~~     ~ ~~~ ~ ~   ~  ~~   ~~   ~~~~~  ~~~ ~ ~~ ~~~~~~~~    ~     ~~   ~~   ~ ~
+~~ ~   ~~~ ~~ ~   ~    ~ ~  ~ ~  ~~~~   ~~~ ~  ~ ~~~~~~~  ~~  ~ ~~ ~    ~~ ~~Q~~
+===== waterfall + eye  t=2.6s =====
+p` :`...;-.~;~-..~:,'':'~,:'_`.:_-_,:~-'`',,.'_;'~;:.`'-'_-::::;_;..:';:_.,:'n  
+ ;,~,:`:-,-;:,-:_.-;`-__~~-'',-,_~-;:'~''`,~`:''_~~`,~-_`;-'~-.;`.'''``:,`.;:.; 
+`.'`~-,'--'..,'_;__~~;`,~-'_`.~;'~.`;`-`.-,;;;,.~:~.-,.`,:'~-.`_,-.-_``_`~:,_,,.
+;;,,;,.;--;~`_;::--,-;.-~:_`~_`:``;.:;_`~;:`-~.~'.:,`:~;-'~;;,`,`.~;-`'`,`,'-`,~
+~:'_;'_;,';;~':'`'.~.:._,,_,;:,~-,`_.',.`~::~_:;~--.,-_.;_--'_::;`,_-':;_-;::;`:
+,-~-_:',,~;;;.,;:-'-`:''`_.`.`_-:,`.'''`.~`;,-,:`~':~..':,,':___;-.~~;''_-;.~:,;
+,''~:_`''``;.`:;-_'~-:;,.~.,_-.,.,':;~,:;`_`_:.:::`~,`''-._~:-_::;;.~-~~:;;,''-'
+-._`,'-.;'~.._;:'`':_'`':;:-::,.:_`,_.:`,,,`,.:.,;_~:~'''~.~`-:__;:''~,:;:;:_'`;
+;_~,'__~.._.~;-'-',``._;-'._'~..``~:``...~``~;'~,-,;.,:`_,~-``-;_`_`'..'~-,;,,-~
+~'-,,_,~:;,_,:',_.~.'-'_';-.;;__'_'.-.`;'`'~.-:::.'-.',`'~:~_,~'__.`_;';:`_~;~`_
+~';.~,'`;_:;.``'`'~~':_._:.~:~,``~,~~,_---.:''`;~-:;;_,`;;';:';`-`~`~-~`:.-~:_'`
+_;,:_':~.~_;u6bmg3unbjzhdxuoz6jl5zusq0epqqftr0c5wes5is0bb3kl5atjjcl,,,...-;`_~-_
+bo5nrepxSW3AHVTY4P7R,tbO9ZF7FX6&UG4_:,,'.;__:Y7AC0M0PXFEFbg`C9U7@@KGAG#&4z8bcbxa
+vyy046owB#Z%RSNP66H4_s96XEQ0R5KZHE'`~:--:-,.'_%6E%F1EWOolu9:5WF6VWLQBSTTafzlc9rb
+-`;`,::.;;._fzv7xbp9qlsfmgxur7ee1bdly7y8rl2t5tcmfqsa546m0jhnh08u1vlw~_:`-~'''-`~
+,_..:::'~_,.~--,','';:,.:-'':`;~`_.~.',_,_,_;::-';_'.;_;'`_~`'.,_'-:~-'-,~_-`,''
+.~.'`...-''~`.:;:~,-,~-:.:;''_':-`;-,,_;~.`~,:_-~_-`.:,-;,,'~_'.`,_,``~;``;._;;-
+-_:-,~`';-_;~:':~~`~_;;-,~'`'`._:',:`_':-,~.`'~.,`,.:,:;`';-.`':-;,'`':_,.-;~,-`
+::.``;-.`..;-~:.`;...~.`;_;._`-;,;.:.';_.:--;__`:~.;'--~:`_`.:;'.``;';.-;,`-~;-_
+;`-~`'-;'_:;`_~._~__.;;;'`:::,`.;-:;;~;:,'~-;-;:.~-,;..':;;'';`.._,~;.-~-_;~~;;;
+~-,,.;`,~.';.,'',`;;.~'~:;.,'_',-:_:,~;,'~`:-;-~~'~,'`~```__;:_-`._..-:_'`_;._-;
+:.`-~'';_``_'`,;~;.:`,~~',~-`~~:,-,`~';`~:..__;:~~:~-~~:-_.''`.`_'''._,,;''.:~'~
+',,;,':'`_..`';_~'~-,.~:;.~.._-,_--'_-'-`;`'-',.:~;~__`',-::`'~,,;~'-'`~_,`~`'';
+.`:';~~,',`~-_.~_,:,_:`',-;.````__~,;~:-;-._':':._`.`.'`;,;.._;_,~:...,:~~'':_.;
+~_.,':~.;~.'_'':_~``,`.:,-`~,~;,~_.-~-:_`_';,,-;`'.;,__,~~`.:;;`:.-'_-',:_``::~~
+~z :`;`;``-,:;:__,_;:,_,__:,`-.:-_~`';;-:.-;.'`,`';.-;-,.;;~:',`-:;-_,,'``_``~~~
+===== eye open  t=4.6s =====
+   :`...;_.~;~-..~:,'::'~,:'_`.:_g8kc0y9fwb21wzd'~;:.`'-'_;::::;_;.~:';:_.,:'   
+ `,~,:`:-,-;:`-:_.-;`-__~07net72hipluwrwnft06ln5qr9okrg_`;-'~-.;`.'''``:,`.;:;: 
+`.'`~-,'--'..,'_;__~9dx20y58o1rvnis6doyfaybvm4tsrcrag2jfblw9-.`_,-_-_``_`~:,_,,.
+;;,,;,.;--;~`_;:l775gdpyrcqf2PB0FW`-:;,`~;:`6E@@MAX4xlr4gni44h6t`.~;-```,`,'-`,~
+::'_;'_;,';;~mlnfeai13#JJ5U@L:,0g2fhseb7o9u39qu;~2VC&BAI61x7ehlu4x2_-':;_-;;:;`:
+,-~-_.',,~;4djtmlgGWWZLTDP'ojxqg%VC05527@0Ev&Eb3fr':MQAKIJ%3WOh847j99;''_-;.~:,;
+,''~:_`''xovjdWG9H@UWHVY.~1bIL1kC4WK0iNX&J5fB330lux02`2NC4LKDOM#4Gus9yi~:_;,''-'
+-._`,'g14wr124JY%01WZ09'cdAgcOO8c0RA04NSJ@k92#Da2QZElr'VGNCHMA#1ZNTD5r2ld3;:,'`;
+;__,'zh010SR8P0MTQHQL._dI2sOZX4CLJQH3NLC%718NPwU2V#NJ2u`_I52YNSRUN9E44Pn0pb;,,-~
+~~-2kzt41YBO@%2TECH0'75z5dQT586O%BB31K5KA3ZUT883#E8Aj5bx'~1K0FSBU2L1UNE4Ffhi4~`_
+~'4sW8&ABE0QNCEODJ@Q'u8aCUBADIP#LE8TM5_-%YF00IY#WDlv9X#04mY%EFUMAULIRMAG1UVK3q'`
+_4t9W6G&YVA3IAVECN#'bjZTT1uoJANHL@A._~'`__`D700HOE0XEs0bb:,THI2RV8DQ9DY4N8D0Eif_
+4oH9FMTDSW3AHVTD4P7.ktRO9ZF7FX6&UG,_:,,'.;_.#Y7AC0MPPXFEjb-QC9U7@@KGAG#&GB8903xa
+vy5WS#GSB#Z%RSNP66H.zs9qXEV0R5KZH~'`~:--:-,.'H%6E%FBEWO%9u~S5WD6VWLQBSTTABBX09rb
+-64P3VOV&&CDZJ3BX71,qlsfm0LM@BIA3F;:---_~:,,HD8X36%IDKYmcj_N900U9NL%H#U@N1VF27x~
+,_sa#D4E9W3#OKIH##&XhuGQ8MSTFUDY47O7.',_,_HSPJP1DFNAs4zm56Y7#SS8HXX9UWWCE0&Nok''
+.~.5fj14NYIOI#WQYGY3,0431A8BNJG0S66NC2@HVSGSXY5XWS5UB8Igd,1JCB5HX0OE2PWGTx4a8,;-
+-_:-,9owmNVCXCL5QT@YH.m710eD2fH6Y%SGPO1U%X3WQHTXt6b8POcd`Y%6AZKC4ROH2L&8ta7;~,-`
+:-.``_-j6samOIRCPE%ZH&.od#da15y3WC@ES%IJ#D8%583LZ9adepp~JWA#6QB9RLC85vs7d,`-~;-;
+;`-~`'-;eq34xi1FFWG6AHC;'ouB3bWIG9udJU2c@PI37&vA8#02d..SKK2SYSUO6Wtrvayk-_;~~;;;
+~-,,.;`,~.'mabeek697Z7KN&;.tnhQ80l8u&XBbDVfSyX#rieit'YI4K8FL@#qposqss-:_'`_;._-;
+:.:-~'';_``_'f3494acot07OPPN`xbcbytoQDKfrZaj@8ml~`YF78R&O8annf1f8wn'._'_;''.:~'~
+',,;,,:'`_...';_re97tj9lv1rj@8I0_--nqg5yx4o'-'1L%L0Chh6et53cxw0,,;~'-'`~_,`~`'';
+.`:'`~~,',`~-_.~_,:,8uo524ma6ooozh02vic7m71hilnl1qfsojn6dk4j._;_,~:...,:~~'':_.;
+ _.,':~.;~.'_'':_~_`,`.:,pxik0m1ihsy0pc8f8emb2ymfe1vtqh,~~`.:;;`:.-,_-',:_``::~ 
+   :`;`;`--,:;:__,~;:,_,__:,`-.:p8ixmm5y3symswo2`';.-;--.;;~:',`-`;-_,,'``_``
+===== wordmark / dissolve  t=7.2s =====
+   :,...;_.~;~-..~:,'::'~,:'_`.3hg8kc0y1fwb21wzdn~;:.`'-'_,::::;_;.;:';:_.,:'   
+ ',~,:`:-,-;:.-:_.-;`-__i07net72hipnuwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:,~ 
+`.'`~-,'--'..,'_;__99dx20y58o1rvnis6doyfaybvm4tsrcrag2jfblw9-.`_,---_``_`~:,_,,.
+;;,,;,.;--;~`_;:l77ngd7yrcqV2PB0F3YLVCCRSNCI6E@@KAX4Hlr4gni44c6t`.~;-`,`,`,'-`,~
+,:'_;'_;,';;~slnfeai1N#JJ5U@LP%~-2fhsebjo9u39_:;~2VC&BAC61C7ehlu4x2_-':;_-;_:;`:
+,-~-_~',,~v4djtmlWGWWZLT#PL%.`qgcVC0558f@W6NtyJ3frw:MQAKIJ%3WO&847j99d''_-;.~:,;
+,''~:_`'nxovjlWG9H@UWHVY20.bqLPks4WK0#bl&J5@v@jc1Ux02`2NL4LKDOM#4Gfs9yii:;;,''-'
+-._`,'g14wrL24JY%01WZ09H:dugcc18c8R,J&:`WHH`7#DUAmzEXr5'GNCHMA#1ZNTDTr2ld3;:_'`;
+;_~,'zh010SR8P0MTQHQLI1;y5s8ZXs.BW73`P6.3~``F;'~,V#&6Muf_I52YNSRUN9E44Pn0pb;,,-~
+~--2kzt41BBO@%2TE7H0MR5ztdQT54#_C_'B0.C;MX'D.0::M.%A@5bxe~1K0FSOU2L1UNE4Ffhi4~`,
+~'4sW8&ABE0QNCEODJ@QR:8aCUBA3;,``~,~~,_H-BV8'LA;84:Ydh204m'ZEXUMAULIRMAG1UVK3q'`
+_4t9W6G7YVA3IAVECN#@,jzhdnu`_`.9V_:.9B0:YFO57~M;'VV'~KC@b3,:HIJRV8DQ9KY4N8D0Eig_
+7oHEFMTDSW3AHVTZ4P7R,tbO9ZF'&.`B;VCVI,T'AID`E;L`-O,1#XFEFbg`C9U7@@KGAG#&GB8E03xa
+vyVWS#GSB#Z%RSNP66H4_s96XEL;J:0,;F'0~:Y-:-5.7_~.,`,,_WO%9u9:5WH6VWLQBSTTABBXH9rb
+-64P3V#V&&CDZJ3BX31G_lsfmgx:~-'P'R%O-F-W~&,5;D:O&6.3'K6m1jh'900U9NL%H#U@N1VF27x~
+,_sa#D4E9WN#OK#I##&X;ukQ8MS'J6;Q5U.~.',_,1__;G0-'.MJ44z296q~#SS8HXK9UWWCE0&Nok''
+.~.5fj14NYIOI#WQEGY3F~g31u475_'Z-`;M4,VF'.`~,6_C6_%`B8IW7t'JCB5HX0OE2PWGTx4a8~;-
+-_:-,9owmNVJXCL5QT8YHE;71CQx23._:'G:Q.IB-,Q.N%%.U`b8PO81oe%6AZKC4ROH2L&8ta7;~,-`
+:;.``:xj6saMOIRPPE%ZH&Z`dqTUh5I;,;.:.'P:.:--;__`Q1adepp0:WA#6QB9RLC8Lvs7db`-~;-,
+;`-~`'-;eq34xuMFF9G6AHCW'ou3Z7oJG9EIK-BG&'~-`&Ju4#02d1.'KK2SYSUO6Wtrvayw-_;~~;;;
+~-,,.;`,~.nmabeek697ZIKN&3.tnhQ80P8utXBV5V3cId#@ieitn`I4KXFL@#2posqss-:_'`_;._-;
+:.;-~'';_``_'fi4945coP07OPPN`socbytoiDKRr3Yj@Smlih:~787&O86nnf1f8wn'._;_;''.:~'~
+',,;,,:'`_..,';_re97tj9lv1rFK8I,_--nqg5yx4on7w,.:L0C&h6etb3cxw0k,;~'-'`~_,`~`'';
+.`:'-~~,',`~-_.~_,:,8uo52tma6ooomh02vic7m71hdlnl1qfsojn6dk4j._;_,~:...,:~~'':_.;
+ _.,':~.;~.'_'':_~~`,`.:bpxik0meihsy0pc8f8emb2ymfe1vtqhk~~`.:;;`:.-:_-',:_``::~ 
+   :`;`;`'-,:;:__,:;:,_,__:,`-.lp8ixdmqy3symswo2f';.-;-:.;;~:',`-';-_,,'``_``
+===== panel morph  t=9.4s =====
+   :_...;_.~;~-..~:,'.:'~,:'_`.3hg8kc0yofwb21wzdn~;:.`'-'_-::::;_;.`:';:_.,:'   
+ _,~,:`:-,-;:~-:_.-;`-__i07net72hip9uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:~~ 
+`.'`~-,'--'..,'_;__99dx20y58o1rvnis6doyfaybvm4tsrcrag2jfblw9-.`_,-'-_``_`~:,_,,.
+;;,,;,.;--;~`_;:l77xgd4yrcqV2PB0FIDNVC5RSNCI6E@@BAX4Hlr4gni44p6t`.~;-`;`,`,'-`,~
+;:'_;'_;,';;~flnfeai1                          M           7ehlu4x2_-':;_-;~:;`:
+,-~-_'',,~v4djtmlWG P               % #                      O&847j99d''_-;.~:,;
+,''~:_`'nxovjwWG9H      H          &                 @        M#4Gss9yii:;;,''-'
+-._`,'g14wrL24JY%0                                            #1ZNTDTr2ld3;:`'`;
+;_;,'zh010SR8P0MTQ                              X             SRUN9E44Pn0pb;,,-~
+~'-2kzt419BO@%2TEY    W                                 C     SZU2L1UNE4Ffhi4~`'
+~'4sW8&ABE0QNCEODJ                                            UMAULIRMAG1UVK3q'`
+_4t9W6GPYVA3IAVECN                                F           GRV8DQ98Y4N8D0Eiu_
+yoHRFMTDSW3AHVTT4P                C I T A D E L    A          U7@@KGAG#&GB8E03xa
+vySWS#GSB#Z%RSNP66                 9S       Y               1 N6VWLQBSTTABBXA9rb
+-64P3V9V&&CDZJ3BXDB            P R O T E C T I O N            0U9NL%H#U@N1VF27x~
+,_sa#D4E9WJ#OK&1##T                     #                     S8HXG9UWWCE0&Nok''
+.~.5fj14NYIOI#WQIGO                  Z                        5HX0OE2PWGTx4a8_;-
+-_:-,9owmNVFXCL5QT     #  I    C                U        S #  KC4ROH2L&8ta7;~,-`
+:~.``;mj6saMOIRZPE    2                         F             B9RLC8Lvs7db`-~;-.
+;`-~`'-;eq34xc2FF2  D M              &                        UO6Wtrvayx-_;~~;;;
+~-,,.;`,~.nmabeek6                                     P      2posqss-:_'`_;._-;
+:.'-~'';_``_'fz4941             P         &                  f1f8wn'._~,;''.:~'~
+',,;,_:'`_.._';_re97t                                      cxw0k,;~'-'`~_,`~`'';
+.`:'_~~,',`~-_.~_,:,8uo52sma6ooo7h02vic7m71hllnl1qfsojn6dk4j._;_,~:...,:~~'':_.;
+ _.,':~.;~.'_'':_~'`,`.:bpxik0m2ihsy0pc8f8emb2ymfe1vtqhk~~`.:;;`:.--_-',:_``::~ 
+   :`;`;`'-,:;:__,:;:,_,__:,`-.lp8ixcm0y3symswo2f';.-;-'.;;~:',`-.;-_,,'``_``
+===== main menu  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |                Antivirus Console                 | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | > [1] Quick Scan                                 | DTr2ld3;:`'`;
+;_;,'zh010SR8 |   [2] Full Scan                                  | E44Pn0pb;,,-~
+~~-2kzt41SBO@ |   [3] Scan a Folder or File                      | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN |   [4] Update Definitions                         | IRMAG1UVK3q'`
+_4t9W6G3YVA3I |   [5] Protection Status                          | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH |   [6] Threat History                             | GAG#&GB8703xa
+vyNWS#GSB#Z%R |   [7] Real-Time Threat Detection           !3    | QBSTTABBX19rb
+-64P3VIV&&CDZ |   [8] Network Control                            | %H#U@N1VF27x~
+,_sa#D4E9W##O |   [9] Security Audit                             | 9UWWCE0&Nok''
+.~.5fj14NYIOI |   [0] Exit                                       | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |      Engine: Windows Defender   Admin: Yes       | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |    Monitor: ACTIVE   Alerts: 3   Threat: HIGH    | rvayv-_;~~;;;
+~-,,.;`,~.nma |      Up/Down select   Enter run   1-9 jump       | ss-:_'`_;._-;
+:.,-~'';_``_' | Sources: log ok proc ok net ok def ok canary ok  | '._.`;''.:~'~
+',,;,~:'`_..' |                                                  | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== real-time monitor  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |              LIVE MONITOR  00:02:17              | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | 01:24:35 !! 203.0.113.44:4444 (common C2 listene | DTr2ld3;:`'`;
+;_;,'zh010SR8 | 01:24:01 !  update_helper.exe running from a use | E44Pn0pb;,,-~
+~~-2kzt41SBO@ | 01:23:09 .. Decoy honeytoken is intact           | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN |                                                  | IRMAG1UVK3q'`
+_4t9W6G3YVA3I |                                                  | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH |                                                  | GAG#&GB8703xa
+vyNWS#GSB#Z%R |                                                  | QBSTTABBX19rb
+-64P3VIV&&CDZ |                                                  | %H#U@N1VF27x~
+,_sa#D4E9W##O |                                                  | 9UWWCE0&Nok''
+.~.5fj14NYIOI |                                                  | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |         Polls 12   Events 48   Alerts 3          | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |          Threat: HIGH     [#######---]           | rvayv-_;~~;;;
+~-,,.;`,~.nma |           Esc = back   Up/Down scroll            | ss-:_'`_;._-;
+:.,-~'';_``_' | Sources: log ok proc ok net ok def ok canary ok  | '._.`;''.:~'~
+',,;,~:'`_..' |                                                  | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== network control  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |                 Network Control                  | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | > 192.168.4.1     74:b6:b6:9f:c7:ed G            | DTr2ld3;:`'`;
+;_;,'zh010SR8 |   192.168.4.30    08:bf:b8:49:02:eb  S           | E44Pn0pb;,,-~
+~~-2kzt41SBO@ |   192.168.4.42    00:17:88:a2:9a:ec   B          | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN |   192.168.4.57    30:57:8e:cf:c5:44    L         | IRMAG1UVK3q'`
+_4t9W6G3YVA3I |   192.168.4.61    08:bf:b8:49:02:ec              | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH |   192.168.4.72    a4:83:e7:11:22:33              | GAG#&GB8703xa
+vyNWS#GSB#Z%R |   192.168.4.88    d8:3a:dd:44:55:66              | QBSTTABBX19rb
+-64P3VIV&&CDZ |   192.168.4.101   f0:18:98:77:88:99              | %H#U@N1VF27x~
+,_sa#D4E9W##O |                                                  | 9UWWCE0&Nok''
+.~.5fj14NYIOI |                                                  | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |          192.168.4.1  74:b6:b6:9f:c7:ed          | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |       8 devices  192.168.4.0/24  01:25:01        | rvayv-_;~~;;;
+~-,,.;`,~.nma |    Up/Down  Enter details  R rescan  W Wi-Fi     | ss-:_'`_;._-;
+:.,-~'';_``_' |    B block U allow L limit N no-limit P ping     | '._.`;''.:~'~
+',,;,~:'`_..' |                 Updated 01:25:01                 | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== device detail  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |               Device 192.168.4.42                | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | IP        192.168.4.42                           | DTr2ld3;:`'`;
+;_;,'zh010SR8 | MAC       00:17:88:a2:9a:ec                      | E44Pn0pb;,,-~
+~~-2kzt41SBO@ | Hostname  kids-tablet                            | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN | State     Reachable                              | IRMAG1UVK3q'`
+_4t9W6G3YVA3I | Interface Wi-Fi                                  | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH | Role      Endpoint                               | GAG#&GB8703xa
+vyNWS#GSB#Z%R | Firewall  BLOCKED (this PC <-> device)           | QBSTTABBX19rb
+-64P3VIV&&CDZ | Bandwidth Unrestricted                           | %H#U@N1VF27x~
+,_sa#D4E9W##O | Scope     traffic between this PC and the device | 9UWWCE0&Nok''
+.~.5fj14NYIOI | Rules are removable with U / N at any time.      | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |    Traffic control is scoped to this PC only.    | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |                 Updated 01:25:01                 | rvayv-_;~~;;;
+~-,,.;`,~.nma |    B block U allow L limit N no-limit P ping     | ss-:_'`_;._-;
+:.,-~'';_``_' |       Up/Down device  Esc back  Reversible       | '._.`;''.:~'~
+',,;,~:'`_..' |               Endpoint   Reachable               | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== wifi sources  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |                  Wi-Fi Sources                   | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | > Morgans                  78% WPA2 @*           | DTr2ld3;:`'`;
+;_;,'zh010SR8 |   HomeNet-5G               61% WPA3              | E44Pn0pb;,,-~
+~~-2kzt41SBO@ |   Cafe Guest               47% OPEN              | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN |   Neighbor                 34% WPA2              | IRMAG1UVK3q'`
+_4t9W6G3YVA3I |                                                  | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH |                                                  | GAG#&GB8703xa
+vyNWS#GSB#Z%R |                                                  | QBSTTABBX19rb
+-64P3VIV&&CDZ |                                                  | %H#U@N1VF27x~
+,_sa#D4E9W##O |                                                  | 9UWWCE0&Nok''
+.~.5fj14NYIOI |                                                  | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |               WPA2-Personal / CCMP               | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |       4 networks  2 saved  current Morgans       | rvayv-_;~~;;;
+~-,,.;`,~.nma |     Up/Down select  Enter details  R rescan      | ss-:_'`_;._-;
+:.,-~'';_``_' |    Esc back  Read-only  No credentials stored    | '._.`;''.:~'~
+',,;,~:'`_..' |                                                  | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== wifi detail  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |                  Wi-Fi: Morgans                  | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | SSID            Morgans                          | DTr2ld3;:`'`;
+;_;,'zh010SR8 | Authentication  WPA2-Personal                    | E44Pn0pb;,,-~
+~~-2kzt41SBO@ | Encryption      CCMP                             | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN | Network type    Infrastructure                   | IRMAG1UVK3q'`
+_4t9W6G3YVA3I | Interface       Wi-Fi                            | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH | Signal          78%                              | GAG#&GB8703xa
+vyNWS#GSB#Z%R | Channel         6  (2.4 GHz)                     | QBSTTABBX19rb
+-64P3VIV&&CDZ | Radio type      802.11n                          | %H#U@N1VF27x~
+,_sa#D4E9W##O | BSSID 1         30:57:8e:cf:c5:44  78%  ch6      | 9UWWCE0&Nok''
+.~.5fj14NYIOI | Saved profile   Yes                              | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |               WPA2-Personal / CCMP               | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |             GOOD - WPA2   CONNECTED              | rvayv-_;~~;;;
+~-,,.;`,~.nma |     Esc back  Up/Down scroll  Source: netsh      | ss-:_'`_;._-;
+:.,-~'';_``_' |     Band from netsh; else channel estimate.      | '._.`;''.:~'~
+',,;,~:'`_..' |            1-10/18  Updated 01:25:08             | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
+===== security audit  t=11.0s =====
+   :_...;'.~;~-..~:,'::'~,:'_`.3hg8kc0ybfwb21wzdn~;:.`'-'_:::::;_;.;:';:_.,:'   
+ :,~,:`:-,-;:_-:_.-;`-__i07net72hip1uwrwnft06ln5qr9okrgz`;-'~-.;`.'''``:,`.;:._ 
+`.'`~-,'--'..                                                      -_``_`~:,_,,.
+;;,,;,.;--;~` +--------------------------------------------------+ ;-```,`,'-`,~
+.:'_;'_;,';;~ |       C I T A D E L   P R O T E C T I O N        | _-':;_-;::;`:
+,-~-__',,~v4d |                  Security Audit                  | 99d''_-;.~:,;
+,''~:_`'nxovj +--------------------------------------------------+ s9yii:_;,''-'
+-._`,'g14wrL2 | > [1] Security Event Summary                     | DTr2ld3;:`'`;
+;_;,'zh010SR8 |   [2] Persistence Check                          | E44Pn0pb;,,-~
+~~-2kzt41SBO@ |   [3] Account Audit                              | 1UNE4Ffhi4~``
+~'4sW8&ABE0QN |   [4] Patch Check                                | IRMAG1UVK3q'`
+_4t9W6G3YVA3I |   [0] Back to Main Menu                          | Q9BY4N8D0Eit_
+qoH@FMTDSW3AH |                                                  | GAG#&GB8703xa
+vyNWS#GSB#Z%R | Read-only checks. No changes are made.           | QBSTTABBX19rb
+-64P3VIV&&CDZ |                                                  | %H#U@N1VF27x~
+,_sa#D4E9W##O |                                                  | 9UWWCE0&Nok''
+.~.5fj14NYIOI |                                                  | E2PWGTx4a8;;-
+-_:-,9owmNVIX +--------------------------------------------------+ H2L&8ta7;~,-`
+:,.``,sj6saMO |      Engine: Windows Defender   Admin: Yes       | 8Lvs7db`-~;-;
+;`-~`'-;eq34x |      Select an audit or press 0 to go back.      | rvayv-_;~~;;;
+~-,,.;`,~.nma |      Up/Down select   Enter run   Esc back       | ss-:_'`_;._-;
+:.,-~'';_``_' | Sources: log ok proc ok net ok def ok canary ok  | '._.`;''.:~'~
+',,;,~:'`_..' |                                                  | '-'`~_,`~`'';
+.`:'`~~,',`~- +--------------------------------------------------+ ...,:~~'':_.;
+ _.,':~.;~.'_                                                      ~_-',:_``::~ 
+   :`;`;`~-,:;:__,~;:,_,__:,`-.lp8ix4mcy3symswo2f';.-;-'.;;~:',`-`;-_,,'``_``
